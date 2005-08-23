@@ -49,7 +49,7 @@
 - [Articolo 39 · Interventi conservativi su beni dello Stato](art-039.md)
 - [Articolo 40 · Interventi conservativi su beni delle regioni e degli altri enti pubblici territoriali](art-040.md)
 - [Articolo 41 · Obblighi di versamento agli Archivi di Stato dei documenti conservati dalle amministrazioni statali](art-041.md)
-- [Articolo 42 · Conservazione degli archivi storici di organi costituzionali](art-042.md)
+- [Art. 42. · Conservazione degli archivi storici di organi costituzionali](art-042.md)
 - [Articolo 43 · Custodia coattiva](art-043.md)
 - [Articolo 44 · Comodato e deposito di beni culturali](art-044.md)
 - [Sezione III Altre forme di protezione](altro/chp_VII.md)
