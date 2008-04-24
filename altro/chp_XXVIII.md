@@ -1,1 +1,1 @@
-## PARTE QUARTA · Sanzioni - - TITOLO I Sanzioni amministrative Capo I Sanzioni relative alla Parte seconda
+## Capo V Disposizioni di prima applicazione e transitorie

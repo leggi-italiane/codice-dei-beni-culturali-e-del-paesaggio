@@ -1,1 +1,1 @@
-## Sezione II Ricerche e rinvenimenti fortuiti nella zona contigua al mare territoriale
+## Capo VI Ritrovamenti e scoperte Sezione I Ricerche e rinvenimenti fortuiti nell'ambito del territorio nazionale
