@@ -226,3 +226,4 @@
 - [Articolo 183 · Disposizioni finali](art-183.md)
 - [Articolo 184 · Norme abrogate e interpretative](art-184.md)
 - [Allegato A](altro/att_Allegato-A.md)
+- [Allegato B](altro/att_Allegato-B.md)
