@@ -61,7 +61,7 @@
 - [Articolo 49 · Manifesti e cartelli pubblicitari](art-049.md)
 - [Articolo 50 · Distacco di beni culturali](art-050.md)
 - [Articolo 51 · Studi d'artista](art-051.md)
-- [Articolo 52 · Esercizio del commercio in aree di valore culturale](art-052.md)
+- [Articolo 52 · Esercizio del commercio in aree di valore culturale e nei locali storici tradizionali](art-052.md)
 - [Capo IV Circolazione in ambito nazionale Sezione I Alienazione e altri modi di trasmissione](altro/chp_VIII.md)
 - [Articolo 53 · Beni del demanio culturale](art-053.md)
 - [Articolo 54 · Beni inalienabili](art-054.md)
