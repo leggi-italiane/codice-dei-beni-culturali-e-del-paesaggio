@@ -14,6 +14,7 @@
 - [Articolo 7-bis · (Espressioni di identita' culturale collettiva)](art-007-bis.md)
 - [Articolo 8 · Regioni e province ad autonomia speciale](art-008.md)
 - [Articolo 9 · Beni culturali di interesse religioso](art-009.md)
+- [Articolo 9-bis. · (Professionisti competenti ad eseguire interventi sui beni culturali).](art-009-bis.md)
 - [PARTE SECONDA · Beni culturali - - TITOLO I Tutela Capo I Oggetto della tutela](altro/chp_III.md)
 - [Articolo 10 · Beni culturali](art-010.md)
 - [Articolo 11](art-011.md)
