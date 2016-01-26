@@ -2,7 +2,7 @@
 
 Integrativo della disciplina di cui agli artt. 63, comma 1;
 
-74, commi 1 e 3; 75, comma 3, lettera a)
+74, commi 1 e 3; ...
 
 A. Categorie di beni:
 
