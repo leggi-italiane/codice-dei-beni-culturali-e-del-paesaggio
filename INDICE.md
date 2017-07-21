@@ -34,7 +34,7 @@
 - [Articolo 23 · Procedure edilizie semplificate](art-023.md)
 - [Articolo 24 · Interventi su beni pubblici](art-024.md)
 - [Articolo 25 · Conferenza di servizi](art-025.md)
-- [Articolo 26 · Valutazione di impatto ambientale](art-026.md)
+- [Articolo 26 · (Valutazione di impatto ambientale).](art-026.md)
 - [Articolo 27 · Situazioni di urgenza](art-027.md)
 - [Articolo 28 · Misure cautelari e preventive](art-028.md)
 - [Sezione II Misure di conservazione](altro/chp_VI.md)
