@@ -17,7 +17,7 @@
 - [Articolo 9-bis. · (Professionisti competenti ad eseguire interventi sui beni culturali).](art-009-bis.md)
 - [PARTE SECONDA · Beni culturali - - TITOLO I Tutela Capo I Oggetto della tutela](altro/chp_III.md)
 - [Articolo 10 · Beni culturali](art-010.md)
-- [Articolo 11](art-011.md)
+- [Articolo 11 · Cose oggetto di specifiche disposizioni di tutela](art-011.md)
 - [Articolo 12 · Verifica dell'interesse culturale](art-012.md)
 - [Articolo 13 · Dichiarazione dell'interesse culturale](art-013.md)
 - [Articolo 14 · Procedimento di dichiarazione](art-014.md)
