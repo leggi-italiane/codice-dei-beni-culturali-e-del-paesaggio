@@ -217,6 +217,7 @@
 - [Articolo 181 · Opere eseguite in assenza di autorizzazione o in difformita' da essa](art-181.md)
 - [PARTE QUINTA · Disposizioni transitorie, abrogazioni ed entrata in vigore - - - -](altro/chp_XXXIII.md)
 - [Art. 182. · Disposizioni transitorie](art-182.md)
+- [Art. 182-bis. · (Ulteriori disposizioni transitorie).](art-182-bis.md)
 - [Articolo 183 · Disposizioni finali](art-183.md)
 - [Articolo 184 · Norme abrogate e interpretative](art-184.md)
 - [Allegato A](altro/att_Allegato-A.md)
