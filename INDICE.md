@@ -150,6 +150,8 @@
 - [Articolo 119 · (Diffusione della conoscenza del patrimonio culturale)](art-119.md)
 - [Articolo 120 · Sponsorizzazione di beni culturali](art-120.md)
 - [Articolo 121 · Accordi con le fondazioni bancarie](art-121.md)
+- [art. 121-bis](art-121-bis.md)
+- [Articolo 121-ter](art-121-ter.md)
 - [Capo III Consultabilita' dei documenti degli archivi e tutela della riservatezza](altro/chp_XXII.md)
 - [Articolo 122 · Archivi di Stato e archivi storici degli enti pubblici: consultabilita' dei documenti](art-122.md)
 - [Articolo 123 · Archivi di Stato e archivi storici degli enti pubblici: consultabilita' dei documenti riservati](art-123.md)
